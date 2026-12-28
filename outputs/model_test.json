@@ -1,0 +1,31 @@
+{
+  "model": "laya:322m-multilingual-bf16",
+  "answers": {
+    "grade": {
+      "type": "choice",
+      "choice": "senior",
+      "probabilities": {
+        "junior": 0.0010878842837842647,
+        "middle": 0.00023232223174330884,
+        "senior": 0.9974775476956619,
+        "lead": 0.0012022457888106396
+      },
+      "confidence": 0.9966367302608825
+    },
+    "work_format": {
+      "type": "choice",
+      "choice": "удалённо",
+      "probabilities": {
+        "офис": 0.029793718054767857,
+        "гибрид": 0.025980081471782303,
+        "удалённо": 0.7888394395854931,
+        "не указано": 0.1553867608879568
+      },
+      "confidence": 0.7184525861139908
+    }
+  },
+  "usage": {
+    "input_tokens": 143,
+    "output_tokens": 0
+  }
+}

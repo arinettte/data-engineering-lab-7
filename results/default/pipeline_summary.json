@@ -1,0 +1,21 @@
+{
+  "sent": 150,
+  "checkpoint": 75,
+  "killed_returncode": -9,
+  "resumed_offset": 75,
+  "resumed_vacancy_id": 106892677,
+  "first_before_offset": 0,
+  "pause_seconds": 120.002,
+  "decision_elapsed_seconds": 441.549,
+  "active_seconds_excluding_pause": 321.548,
+  "active_vacancies_per_minute": 27.99,
+  "end_to_end_seconds_from_decision_start": 448.594,
+  "overall_vacancies_per_minute": 20.063,
+  "initial_lag_before_decision": 150,
+  "lag_at_stop": 75,
+  "final_decision_lag": 0,
+  "final_sink_lag": 0,
+  "sink_offset": 150,
+  "answers_end": 150,
+  "iceberg_rows": 150
+}

@@ -1,0 +1,21 @@
+1/20 id=106662282 chars=6402 full=не указано chunks=офис ratio=0.9713 errors=
+2/20 id=106633548 chars=6144 full=офис chunks=удалённо ratio=0.9519 errors=
+3/20 id=97320862 chars=5653 full=офис chunks=удалённо ratio=1.0748 errors=
+4/20 id=106580478 chars=5129 full=офис chunks=офис ratio=1.0783 errors=
+5/20 id=106379403 chars=4950 full=офис chunks=офис ratio=1.1392 errors=
+6/20 id=105952629 chars=4435 full=офис chunks=офис ratio=1.024 errors=
+7/20 id=106018958 chars=4387 full=не указано chunks=не указано ratio=1.1007 errors=
+8/20 id=107078912 chars=4174 full=офис chunks=офис ratio=0.9976 errors=
+9/20 id=106563738 chars=4123 full=офис chunks=офис ratio=1.0523 errors=
+10/20 id=107256703 chars=4056 full=офис chunks=офис ratio=0.9735 errors=
+11/20 id=107114823 chars=3964 full=офис chunks=офис ratio=1.0577 errors=
+12/20 id=104067744 chars=3956 full=не указано chunks=гибрид ratio=1.0749 errors=
+13/20 id=106472221 chars=3731 full=удалённо chunks=удалённо ratio=1.0305 errors=
+14/20 id=106631661 chars=3701 full=офис chunks=удалённо ratio=1.0688 errors=
+15/20 id=106563679 chars=3649 full=офис chunks=офис ratio=1.0208 errors=
+16/20 id=102167698 chars=3570 full=офис chunks=офис ratio=1.1015 errors=
+17/20 id=106140983 chars=3283 full=гибрид chunks=офис ratio=1.1433 errors=
+18/20 id=107154505 chars=3228 full=офис chunks=офис ratio=1.1276 errors=
+19/20 id=107154152 chars=3217 full=офис chunks=офис ratio=1.0788 errors=
+20/20 id=107054577 chars=3153 full=офис chunks=офис ratio=1.1155 errors=
+{"at": "2026-12-28T20:19:30.172+00:00", "event": "benchmark_done", "model": "laya:322m-multilingual-bf16", "selection": "20 longest descriptions in selected batch", "n": 20, "paired_success": 20, "changed": 6, "full_errors": 0, "chunks_errors": 0, "mean_full_seconds": 1.9744034, "mean_chunks_seconds": 2.07548655, "time_ratio": 1.05119680709626, "chunk_chars": 2400, "overlap_chars": 300}

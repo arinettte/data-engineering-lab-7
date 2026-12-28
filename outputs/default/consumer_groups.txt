@@ -1,0 +1,402 @@
+
+2026-12-28T20:23:22.871+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          1               150             149             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:23:30.627+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          3               150             147             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:23:38.489+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          5               150             145             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:23:46.400+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          7               150             143             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:23:54.542+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          9               150             141             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:24:02.506+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          13              150             137             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:24:10.424+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          17              150             133             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:24:18.332+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          20              150             130             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:24:26.441+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          25              150             125             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:24:34.372+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          29              150             121             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:24:42.196+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          33              150             117             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:24:50.258+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          37              150             113             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:24:58.291+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          41              150             109             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:25:06.730+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          43              150             107             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:25:14.806+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          48              150             102             rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:25:22.908+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          52              150             98              rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:25:31.028+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          55              150             95              rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:25:39.067+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          60              150             90              rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:25:47.224+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          66              150             84              rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:25:55.340+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          71              150             79              rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:26:01.987+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:26:03.447+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:26:09.944+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:26:16.485+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:26:22.942+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:26:29.353+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:26:35.869+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:26:42.283+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              rdkafka-4ff36a39-1586-45d5-8071-11b1b2398c9b /172.17.0.1     rdkafka
+
+
+2026-12-28T20:26:48.868+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:26:55.306+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:27:01.815+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:27:08.414+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:27:14.873+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:27:21.384+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:27:27.826+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:27:34.285+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:27:40.732+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:27:47.219+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:27:53.802+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:28:00.313+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          75              150             75              -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:28:04.229+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          76              150             74              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:28:11.974+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          79              150             71              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:28:19.880+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          84              150             66              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:28:27.919+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          88              150             62              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:28:35.945+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          91              150             59              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:28:44.305+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          96              150             54              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:28:52.265+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          99              150             51              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:29:00.148+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          104             150             46              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:29:08.216+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          107             150             43              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:29:16.366+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          109             150             41              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:29:24.536+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          114             150             36              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:29:32.516+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          119             150             31              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:29:40.670+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          122             150             28              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:29:48.752+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          127             150             23              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:29:57.130+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          132             150             18              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:30:05.038+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          135             150             15              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:30:13.075+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          138             150             12              rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:30:21.003+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          143             150             7               rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:30:28.957+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+lab7-decision   vacancies       0          147             150             3               rdkafka-c704ebd8-e0df-4e19-b16f-d7d1231343e1 /172.17.0.1     rdkafka
+
+
+2026-12-28T20:30:36.720+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          150             150             0               -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:30:48.766+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-decision   vacancies       0          150             150             0               -               -               -
+
+Consumer group 'lab7-decision' has no active members.
+
+
+2026-12-28T20:30:50.234+00:00 $ docker exec lab7-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group lab7-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+lab7-sink       answers         0          150             150             0               -               -               -
+
+Consumer group 'lab7-sink' has no active members.
+

@@ -1,0 +1,23 @@
+{
+  "source": "('lake', 'silver')",
+  "location": "file:///home/arinette/projects/data-engineering-lab-6/work/local/default/warehouse/lake/silver",
+  "snapshot_id": 485753615973484463,
+  "silver_rows": 2546,
+  "selected": 150,
+  "distinct_ids": 150,
+  "distinct_descriptions": 150,
+  "first": {
+    "rank": 1,
+    "vacancy_id": 107118795,
+    "published_at": "2024-09-14",
+    "description_chars": 1354,
+    "description_sha256": "05db1e7bdf528022c2045c9aa7dce6d1c01777952ca1cb921c09da5be958cdf3"
+  },
+  "last": {
+    "rank": 150,
+    "vacancy_id": 107051439,
+    "published_at": "2024-09-10",
+    "description_chars": 1619,
+    "description_sha256": "ec84a63b0315dac6a1a4907b021342eacfb1d4f262ef7a6472007e2aa519c9e8"
+  }
+}

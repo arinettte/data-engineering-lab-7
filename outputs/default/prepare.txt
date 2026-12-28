@@ -1,0 +1,7 @@
+{"at": "2026-12-28T18:37:40.877+00:00", "event": "prepared", "silver_rows": 2546, "selected": 150, "unique_descriptions": 150, "newest": "2024-09-14", "oldest": "2024-09-10"}
+Манифест: /home/arinette/projects/data-engineering-lab-7/results/default/selection.csv
+{'rank': 1, 'vacancy_id': 107118795, 'published_at': '2024-09-14', 'description_chars': 1354, 'description_sha256': '05db1e7bdf528022c2045c9aa7dce6d1c01777952ca1cb921c09da5be958cdf3'}
+{'rank': 2, 'vacancy_id': 106870480, 'published_at': '2024-09-14', 'description_chars': 1355, 'description_sha256': 'ddebaac44fcd6e14b62c08f725f2c0a9a8603c549134d90d39f0f685bdd55c98'}
+{'rank': 3, 'vacancy_id': 106666239, 'published_at': '2024-09-14', 'description_chars': 1431, 'description_sha256': 'a676729f054c0aeba2a6d286dbdeee846b5d6bc5f417d1f01d7c10a9a680dfdd'}
+{'rank': 4, 'vacancy_id': 106662282, 'published_at': '2024-09-14', 'description_chars': 6402, 'description_sha256': '2e6d2a73b9fb26a08cdd91f9586efa3092cbce987352dbfb98e7a41a67d9e963'}
+{'rank': 5, 'vacancy_id': 106633548, 'published_at': '2024-09-14', 'description_chars': 6144, 'description_sha256': '41a9b300cfbef810696fb8506240dbb06c07a94ced2f28d0bdfcc560a3dda93a'}

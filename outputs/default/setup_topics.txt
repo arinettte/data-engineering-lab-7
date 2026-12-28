@@ -1,0 +1,4 @@
+Created: vacancies
+Created: answers
+{"at": "2026-12-28T20:15:42.472+00:00", "event": "topic", "name": "vacancies", "partitions": 1}
+{"at": "2026-12-28T20:15:42.473+00:00", "event": "topic", "name": "answers", "partitions": 1}

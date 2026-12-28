@@ -1,0 +1,14 @@
+{
+  "model": "laya:322m-multilingual-bf16",
+  "selection": "20 longest descriptions in selected batch",
+  "n": 20,
+  "paired_success": 20,
+  "changed": 6,
+  "full_errors": 0,
+  "chunks_errors": 0,
+  "mean_full_seconds": 1.9744034,
+  "mean_chunks_seconds": 2.07548655,
+  "time_ratio": 1.05119680709626,
+  "chunk_chars": 2400,
+  "overlap_chars": 300
+}
